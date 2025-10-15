@@ -1,3 +1,5 @@
+실제 소스 코드는 Private 저장소에 보관되어 있으며, 필요 시 별도 초대 후 열람 가능합니다.
+
 ## 🧾 Payment Gateway Integration
 
 | Repository | Tech Stack | Description |
